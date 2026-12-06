@@ -1,4 +1,6 @@
-# 🌙 Lunavael Studios
+<p align="center"><img src="https://lunavael-studios.github.io/assets/logo-256.png" width="140" alt="Lunavael Studios logo"></p>
+
+<h1 align="center">Lunavael Studios</h1>
 
 **An independent game studio making fast, cross-platform multiplayer games.**
 Grab a friend on your phone or PC and drop into a match together.
